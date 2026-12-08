@@ -1,0 +1,117 @@
+{
+  "merchant": {
+    "name": "Bistro Verde",
+    "currency": "INR",
+    "lastUpdated": "2026-12-08T12:00:00Z"
+  },
+  "items": [
+    {
+      "id": "item-001",
+      "name": "Truffle Wild Mushroom Risotto",
+      "description": "Creamy Arborio rice slow-cooked with porcini mushrooms, black truffle oil, and aged Parmesan.",
+      "category": "Mains",
+      "flags": ["vegetarian", "gluten-free", "chef-special"],
+      "price": 1913,
+      "available": true
+    },
+    {
+      "id": "item-002",
+      "name": "Crispy Calamari & Meyer Lemon Aioli",
+      "description": "Lightly dusted squid rings served with charred lemon and house-made garlic herb aioli.",
+      "category": "Starters",
+      "flags": ["seafood", "popular"],
+      "price": 1190,
+      "available": true
+    },
+    {
+      "id": "item-003",
+      "name": "Roasted Beet & Citrus Quinoa Bowl",
+      "description": "Tri-color quinoa, roasted golden beets, blood orange segments, toasted pepitas, and tahini dressing.",
+      "category": "Salads",
+      "flags": ["vegan", "gluten-free", "nut-free"],
+      "price": 1360,
+      "available": true
+    },
+    {
+      "id": "item-004",
+      "name": "Pan-Seared Atlantic Salmon",
+      "description": "Crispy-skin salmon fillet over blistered asparagus, herb fingerling potatoes, and caper butter sauce.",
+      "category": "Mains",
+      "flags": ["seafood", "gluten-free"],
+      "price": 2295,
+      "available": true
+    },
+    {
+      "id": "item-005",
+      "name": "Spicy Calabrian Chili Margherita",
+      "description": "San Marzano tomato sauce, fior di latte mozzarella, fresh basil, and crushed Calabrian chilies.",
+      "category": "Mains",
+      "flags": ["vegetarian", "spicy"],
+      "price": 1573,
+      "available": true
+    },
+    {
+      "id": "item-006",
+      "name": "Charred Shishito Peppers",
+      "description": "Blistered shishito peppers tossed in smoked sea salt, yuzu zest, and sesame furikake.",
+      "category": "Starters",
+      "flags": ["vegan", "spicy", "gluten-free"],
+      "price": 893,
+      "available": true
+    },
+    {
+      "id": "item-007",
+      "name": "Classic Caesar with Herb Croutons",
+      "description": "Crisp romaine hearts, shaved Parmigiano-Reggiano, sourdough croutons, and house anchovy dressing.",
+      "category": "Salads",
+      "flags": ["popular"],
+      "price": 1148,
+      "available": true
+    },
+    {
+      "id": "item-008",
+      "name": "Dark Chocolate Espresso Torte",
+      "description": "Flourless 70% dark chocolate cake infused with espresso, topped with whipped mascarpone.",
+      "category": "Desserts",
+      "flags": ["vegetarian", "gluten-free"],
+      "price": 935,
+      "available": true
+    },
+    {
+      "id": "item-009",
+      "name": "Matcha Yuzu Sparkler",
+      "description": "Ceremonial-grade matcha whisked over sparkling yuzu tonic and crushed ice.",
+      "category": "Beverages",
+      "flags": ["vegan", "gluten-free", "non-alcoholic"],
+      "price": 638,
+      "available": true
+    },
+    {
+      "id": "item-010",
+      "name": "Smoked Old Fashioned",
+      "description": "Small-batch bourbon, demerara syrup, aromatic bitters, and charred orange peel.",
+      "category": "Beverages",
+      "flags": ["popular"],
+      "price": 1275,
+      "available": true
+    },
+    {
+      "id": "item-011",
+      "name": "Cardamom Pistachio Panna Cotta",
+      "description": "Silky vanilla bean cream infused with green cardamom and crushed roasted pistachios.",
+      "category": "Desserts",
+      "flags": ["vegetarian", "gluten-free"],
+      "price": 893,
+      "available": true
+    },
+    {
+      "id": "item-012",
+      "name": "Crispy Tofu & Chili Crunch Bao",
+      "description": "Steamed pillowy bao buns filled with crispy organic tofu, pickled daikon, and house chili crisp.",
+      "category": "Starters",
+      "flags": ["vegan", "spicy"],
+      "price": 1063,
+      "available": false
+    }
+  ]
+}

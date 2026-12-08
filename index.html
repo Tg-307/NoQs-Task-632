@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Menu Search &amp; Filtering Engine</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <p class="eyebrow">Live Merchant Catalog</p>
+        <h1 id="merchant-name">Merchant Menu</h1>
+        <p class="subtitle">
+          Search by dish name, category, or dietary flag in real time.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="controls" aria-label="Menu search and filters">
+        <div class="control-group control-group--search">
+          <label for="menu-search">Search Menu</label>
+          <input
+            id="menu-search"
+            type="search"
+            placeholder="Search items, categories, or flags (e.g. vegan, spicy, risotto)..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="control-group">
+          <label for="category-filter">Category</label>
+          <select id="category-filter">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="flag-filter">Dietary / Tag Flag</label>
+          <select id="flag-filter">
+            <option value="all">All Flags</option>
+          </select>
+        </div>
+
+        <div class="control-actions">
+          <button id="reset-filters" type="button" class="btn-reset">
+            Reset
+          </button>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <p id="results-count" aria-live="polite">Initializing...</p>
+      </div>
+
+      <section
+        id="menu-catalog"
+        class="menu-grid"
+        aria-label="Menu items"
+      ></section>
+    </main>
+
+    <script type="module" src="./menuEngine.js"></script>
+  </body>
+</html>
